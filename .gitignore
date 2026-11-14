@@ -1,0 +1,10 @@
+/backup/
+__pycache__/
+*.py[cod]
+/dictionary.json
+/zh-ui.generated.js
+/vendor/engine.reference.js
+*.asar
+*.asar.*
+.env
+.env.*

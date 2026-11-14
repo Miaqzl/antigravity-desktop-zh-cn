@@ -1,0 +1,19 @@
+name: Check localization
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python build.py
+      - run: node --check zh-ui.generated.js
+      - run: node test-ui.cjs
+      - run: python -m py_compile patch.py build.py
