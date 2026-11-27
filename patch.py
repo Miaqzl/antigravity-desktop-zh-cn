@@ -24,11 +24,13 @@ def extract(data, header, start, name):
     offset = start + int(meta['offset'])
     return data[offset:offset+meta['size']]
 
+SUPPORTED_VERSION = '2.35.2'
+
 def build(data, payload, dictionary=None):
     header, start = read_asar(data)
     package = json.loads(extract(data,header,start,'package.json'))
-    if package['version'] != '2.32.1':
-        raise RuntimeError('Only Antigravity Desktop 2.32.1 is supported; refusing to patch.')
+    if package['version'] != SUPPORTED_VERSION:
+        raise RuntimeError(f'Only Antigravity Desktop {SUPPORTED_VERSION} is supported (found {package["version"]}); refusing to patch.')
     files = []
     def collect(node, prefix=''):
         for name, meta in node.get('files',{}).items():
@@ -50,6 +52,8 @@ def build(data, payload, dictionary=None):
             content=content.replace(anchor,anchor+b'\n'+native)
         elif name=='dist/loadingOverlay.js':
             content=content.replace(b'Loading Antigravity','正在加载 Antigravity'.encode())
+        elif name=='dist/provisionSplash.js':
+            content=content.replace(b'Setting up WSL: ','正在配置 WSL：'.encode())
         if content!=extract(data,header,start,name):
             replacements[name]=content
             if 'integrity' in meta:
@@ -90,8 +94,21 @@ def main():
     print(f'Version: {version}; archive verification passed; original {len(current)} bytes, patched {len(result)} bytes')
     if args.action=='check': return
     BACKUP.parent.mkdir(exist_ok=True)
-    if BACKUP.exists() and BACKUP.read_bytes()!=current: raise RuntimeError('Existing backup differs; refusing to overwrite')
-    if not BACKUP.exists(): shutil.copy2(TARGET,BACKUP)
+    if BACKUP.exists():
+        old_backup = BACKUP.read_bytes()
+        if old_backup != current:
+            bh, bs = read_asar(old_backup)
+            old_version = json.loads(extract(old_backup, bh, bs, 'package.json')).get('version', 'unknown')
+            if old_version == version:
+                raise RuntimeError('Existing backup differs; refusing to overwrite')
+            archived = BACKUP.parent / f'app.asar.{old_version}.original'
+            if not archived.exists():
+                BACKUP.replace(archived)
+            else:
+                BACKUP.unlink()
+            shutil.copy2(TARGET, BACKUP)
+    else:
+        shutil.copy2(TARGET, BACKUP)
     manifest={'version':version,'original_sha256':sha(current),'patched_sha256':sha(result),'target':str(TARGET)}
     temp=TARGET.with_suffix('.asar.zh-tmp'); temp.write_bytes(result); os.replace(temp,TARGET)
     STATE.write_text(json.dumps(manifest,indent=2),'utf-8')

@@ -890,3 +890,328 @@ Time	时间
 at	于
 yet	暂无
 Started	已启动
+Orchestrator	编排器
+Orchestrator Model	编排器模型
+Executor Model	执行器模型
+Orchestrator Settings	编排器设置
+Orchestrator model selection	编排器模型选择
+The Orchestrator's own planner	编排器内置规划器
+Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.	选择编排器使用的模型。将更强的大模型作为编排器，搭配更快、成本更低的执行器，可用更少的 Token 获得高质量结果。
+Default uses server-managed routing and Orchestrator quota. Custom pins specific models for orchestration and execution.	默认模式使用服务端托管路由和编排器配额；自定义模式可为编排和执行分别指定模型。
+Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.	负责规划工作、做出设计决策并审查结果。建议选择旗舰模型；您也可以在模型菜单的编排器行中为每个对话单独选择。
+Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.	负责执行计划：搜索、编辑、构建和测试。建议选择更快、更经济的模型。
+Offloads routine steps to a faster executor. Same quality, fewer tokens used.	将常规步骤交由更快的执行器处理，在保持同样质量的同时减少 Token 消耗。
+Controls how much time and quota the model spends reasoning before responding. Higher effort improves accuracy on hard problems, at the cost of slower responses and higher quota use.	控制模型在回复前投入多少推理时间与配额。更高的推理强度可提升复杂问题的准确度，但会降低响应速度并消耗更多配额。
+Default (Gemini Pro)	默认 (Gemini Pro)
+Reset to auto	重置为自动
+Browsing data	浏览数据
+Clear Browsing Data?	清除浏览数据？
+Clear history, cookies and site data from the built-in browser, or manage cookies for each site.	清除内置浏览器的历史记录、Cookie 和网站数据，或按网站管理 Cookie。
+Choose what to clear from the built-in browser. It can't be undone.	选择要从内置浏览器清除的内容。此操作无法撤销。
+Cookies by Site	按网站查看 Cookie
+Cookies and other site data	Cookie 和其他网站数据
+Cookies, site storage and cache. Signs you out of all sites in the built-in browser and reloads its open tabs.	包括 Cookie、网站存储和缓存。会退出内置浏览器中所有网站的登录状态并重新加载已打开的标签页。
+Visited URLs and autocomplete suggestions.	已访问的网址和自动补全建议。
+An agent is using the built-in browser. Clearing its data signs the agent out of sites and may interrupt its task.	有智能体正在使用内置浏览器。清除数据会导致智能体退出网站登录，并可能中断其任务。
+Cleared built-in browser data	已清除内置浏览器数据
+Cleared built-in browser history	已清除内置浏览器历史记录
+Couldn't clear browsing data. Try again.	无法清除浏览数据，请重试。
+Couldn't load cookies.	无法加载 Cookie。
+Sites with cookies	包含 Cookie 的网站
+No sites have cookies in the built-in browser.	内置浏览器中没有保存 Cookie 的网站。
+Search sites	搜索网站
+Search sites...	搜索网站…
+Enable browser agent	启用浏览器智能体
+Browser screenshot	浏览器截图
+Open browser screenshot	打开浏览器截图
+No browser steps recorded	未记录浏览器步骤
+Inbox	收件箱
+Inbox Mode	收件箱模式
+Auto-Resolve	自动归结
+Resolved	已归结
+Moved to Resolved.	已移至“已归结”。
+Conversation resolved	对话已归结
+Resolve conversation	归结对话
+Return to Inbox	移回收件箱
+Returned conversation to Inbox	已将对话移回收件箱
+Move idle Inbox conversations to Resolved automatically after the selected time.	在所选时间后自动将空闲的收件箱对话移至“已归结”。
+Keep running conversations in a separate Working section instead of in the Inbox.	将正在运行的对话显示在单独的“进行中”分区，而非留在收件箱中。
+Working Section	“进行中”分区
+All caught up	已全部处理
+Customize Sidebar	自定义侧边栏
+View archived in the sidebar (Customize Sidebar).	可在侧边栏查看已归档对话（自定义侧边栏）。
+Automatically pin conversations when you send a message. Unpin as needed to keep your Pinned list focused.	发送消息时自动置顶对话。您可按需取消置顶，以保持置顶列表精简。
+Show Automations	显示自动化
+Show Plugins	显示插件
+Show or Hide Plugins	显示或隐藏插件
+Last Activity	最近活动
+Manual Order	手动排序
+Locked while grouped by Status	按状态分组时已锁定
+Move Conversation	移动对话
+Select Sidebar Item 1	选择侧边栏第 1 项
+Select Sidebar Item 2	选择侧边栏第 2 项
+Select Sidebar Item 3	选择侧边栏第 3 项
+Select Sidebar Item 4	选择侧边栏第 4 项
+Select Sidebar Item 5	选择侧边栏第 5 项
+Select Sidebar Item 6	选择侧边栏第 6 项
+Select Sidebar Item 7	选择侧边栏第 7 项
+Select Sidebar Item 8	选择侧边栏第 8 项
+Select Sidebar Item 9	选择侧边栏第 9 项
+3 days	3 天
+7 days	7 天
+14 days	14 天
+21 days	21 天
+Any time	不限时间
+Keybinding Scheme	快捷键方案
+Customize Shortcuts	自定义快捷键
+Antigravity (AGY) Style	Antigravity (AGY) 风格
+VS Code Default	VS Code 默认
+VS Code keyboard shortcuts	VS Code 键盘快捷键
+Choose between non-colliding VS Code defaults or standalone Antigravity chords.	在不冲突的 VS Code 默认快捷键与独立 Antigravity 组合键之间选择。
+Manage your keybinding scheme and customize shortcuts in VS Code.	在 VS Code 中管理快捷键方案并自定义快捷键。
+All active Antigravity shortcuts and user keybinding overrides are managed directly by VS Code.	所有生效的 Antigravity 快捷键和用户自定义覆盖均由 VS Code 直接管理。
+Choose which key sends a message in the chat composer.	选择在对话输入框中用于发送消息的按键。
+Press Enter to send, Shift+Enter for a new line.	按 Enter 发送，按 Shift+Enter 换行。
+Press Ctrl+Enter to send, Enter for a new line.	按 Ctrl+Enter 发送，按 Enter 换行。
+Press Cmd+Enter to send, Enter for a new line.	按 Cmd+Enter 发送，按 Enter 换行。
+Messages now send immediately. Configure in	消息现在会立即发送。配置位置：
+Ctrl+click to open	按住 Ctrl 点击打开
+Cmd+click to open	按住 Cmd 点击打开
+Terminal: Select All	终端：全选
+Terminal window	终端窗口
+Application Menu	应用菜单
+Managed by application menu	由应用菜单管理
+Input Box	输入框
+Command prompt	命令提示
+Toggle Virtual Machine	切换虚拟机
+Switch to RTL text direction	切换为从右到左文本方向
+Switch to default text direction	切换为默认文本方向
+Dictation languages	听写语言
+Available dictation languages	可用听写语言
+Dictation language options	听写语言选项
+Selected dictation languages	已选听写语言
+Toggle language list	展开或收起语言列表
+Auto-detect (browser defaults)	自动检测（浏览器默认）
+Constrain voice dictation to selected languages in priority order. Leave empty to auto-detect.	按优先级顺序将语音听写限制为所选语言；留空则自动检测。
+Search languages to add (e.g. English, Spanish, 中文, yue)...	搜索要添加的语言（例如 English、Spanish、中文、yue）…
+Voice dictation unavailable	语音听写不可用
+Stop transcription	停止转写
+Check that the microphone is unmuted and the right input device is selected.	请检查麦克风未静音且已选择正确的输入设备。
+Microphone access is blocked by your operating system. Grant microphone permission in System Settings and try again.	操作系统已阻止麦克风访问权限。请在系统设置中授予麦克风权限后重试。
+Microphone capture ended unexpectedly.	麦克风采集意外终止。
+Microphone capture failed.	麦克风采集失败。
+Microphone capture is not supported in this environment.	当前环境不支持麦克风采集。
+Microphone is already in use by another recording session.	麦克风正被其他录音会话占用。
+Microphone problem	麦克风问题
+Microphone silent	麦克风无声音
+No microphone was found on this machine. Connect or enable an input device and try again.	此设备未检测到麦克风。请连接或启用输入设备后重试。
+Speech recognition service is failing, and the current model doesn't support direct audio file input.	语音识别服务出现故障，且当前模型不支持直接输入音频文件。
+Chinese (Mandarin)	中文（普通话）
+Bundles	扩展包
+Add bundle	添加扩展包
+Remove bundle	移除扩展包
+Review bundle before adding	添加前审查扩展包
+Review contents	审查内容
+Curated sets of plugins for common workflows and roles.	面向常见工作流和角色的精选插件组合。
+Loading bundles...	正在加载扩展包…
+No bundles available.	暂无可用扩展包。
+Failed to load marketplace bundles. Please try again.	加载市场扩展包失败，请重试。
+Failed to add bundle.	添加扩展包失败。
+Failed to add bundle. Please try again.	添加扩展包失败，请重试。
+Failed to update the bundle.	更新扩展包失败。
+Failed to update the bundle. Please try again.	更新扩展包失败，请重试。
+Installed separately	单独安装
+Disabling or removing this bundle doesn't affect it.	禁用或移除此扩展包不会影响该项目。
+Removed from the marketplace. Stays installed until you uninstall it.	已从市场下架。卸载前仍会保持安装状态。
+Plugin permissions	插件权限
+Changes plugins can make without asking.	插件无需询问即可执行的更改。
+Nothing is always allowed. You'll be asked before this plugin makes changes.	当前没有始终允许的操作。此插件在执行更改前会征求您的同意。
+These come with the plugin and can't be revoked.	这些权限随插件自带，无法撤销。
+Revoke all	全部撤销
+Plugin disabled	插件已禁用
+Start Plugin	启动插件
+This plugin is currently stopped. Events and stdout streams will appear here once started.	此插件当前已停止。启动后将在此处显示事件和标准输出流。
+Filter plugins	筛选插件
+Filters	筛选条件
+Clear category	清除分类
+Most popular first	按热门程度优先
+Most popular matches first	按热门匹配优先
+Plugins Options	插件选项
+Coordinators Options	协调器选项
+Included with plugin	随插件附带
+From a plugin	来自插件
+Declared by	声明来源
+UI Plugin (SidePanel)	界面插件（侧面板）
+Sidecar disabled	Sidecar 已禁用
+No MCP servers available.	暂无可用的 MCP 服务器。
+No sign-in required. This app is ready to use.	无需登录，此应用已可直接使用。
+Connected account	已连接账号
+Disconnect account	断开账号连接
+Reconnect account	重新连接账号
+Side Question Selection	旁白提问选择
+Insert into main conversation	插入主对话
+Unarchive the main conversation to insert	取消归档主对话后即可插入
+Continue as a new conversation	作为新对话继续
+Continue as a New Conversation	作为新对话继续
+Continue in Current Workspace	在当前工作区中继续
+Continue in New Workspace	在新工作区中继续
+Continue in Shared Workspace	在共享工作区中继续
+Answered in chat	已在对话中回答
+In chat	在对话中
+Type your own answer	输入自定义回答
+The main conversation's input isn't available right now.	主对话输入框当前不可用。
+This side question isn't available in this conversation.	此对话中无法使用该旁白提问。
+Applies to /btw and messages sent after this turn	适用于 /btw 以及本轮之后发送的消息
+Applies to messages sent after this turn	适用于本轮之后发送的消息
+Agent finished. Queued messages send after background work finishes.	智能体已完成。排队消息将在后台任务结束后发送。
+Sends after background work finishes.	将在后台任务结束后发送。
+Instead of queueing, try asking the agent to do something after the current task.	除排队发送外，也可以让智能体在当前任务完成后再执行后续操作。
+Failed to send queued message	排队消息发送失败
+Interrupt Agent	中断智能体
+Waiting for subagent	正在等待子智能体
+Waiting for approval to grant administrator access	正在等待授予管理员权限的批准
+Unsent draft	未发送的草稿
+Response actions	回复操作
+Reply	回复
+Edits the conversation title	编辑对话标题
+Loading messages	正在加载消息
+Loading newer messages	正在加载较新消息
+Loaded older messages	已加载较早消息
+Searching older messages	正在搜索较早消息
+Couldn't load older messages. Try again.	无法加载较早消息，请重试。
+Couldn't load older messages, retry	无法加载较早消息，点击重试
+Permission decision	权限决策
+Permissions cannot be changed while the agent is running	智能体运行期间无法更改权限
+Allowed by you	您已允许
+Allowed in this conversation	此对话中已允许
+Always allowed	始终允许
+Always allowed in this project	此项目中始终允许
+Always open	始终打开
+Any resource	任意资源
+Access restricted	访问受限
+Checking access...	正在检查访问权限…
+Yes, allow for this conversation	是，在此对话中允许
+Yes, allow for this task	是，在此任务中允许
+Yes, allow in this conversation	是，在此对话中允许
+Yes, always allow	是，始终允许
+Yes, always allow in this project	是，在此项目中始终允许
+Add anyway	仍要添加
+Cloud conversation	云端对话
+Cloud Conversation	云端对话
+Clone from Remote	从远程克隆
+Clone from This Computer	从本机克隆
+Clone locally	克隆到本地
+New Remote Project	新建远程项目
+Open in Remote	在远程打开
+Open with	打开方式
+System default app	系统默认应用
+Search Hosts…	搜索主机…
+Search Repositories…	搜索仓库…
+Search by name or username	按名称或用户名搜索
+Search identities	搜索身份
+No matching identities	没有匹配的身份
+Matches this automation's active identity.	与此自动化的当前身份匹配。
+Personal agent running as you	以您的身份运行的个人智能体
+Shared agent for your team	供团队共享的智能体
+For Me	仅供本人
+For My Team	供团队使用
+Runs on this machine	在本机运行
+Agent goal	智能体目标
+What should this agent accomplish?	希望此智能体完成什么目标？
+Couldn't create the agent. Try again.	无法创建智能体，请重试。
+Failed to list custom agents	无法列出自定义智能体
+No agents	暂无智能体
+No longer active	已不再活跃
+Not started	未启动
+Stalled	已停滞
+Provisioning	正在配置环境
+Computer	电脑
+Live preview unavailable	实时预览不可用
+Screen locked: agents can't use this Mac until you unlock it	屏幕已锁定：解锁前智能体无法操作此 Mac
+Describe your changes	描述您的更改
+Set up my environment	配置我的环境
+File exceeds the 200MB display limit, so it can't be opened or downloaded here.	文件超过 200MB 显示限制，无法在此打开或下载。
+Telemetry is turned off for your account.	您的账号已关闭遥测功能。
+This setting is turned off for your account.	您的账号已关闭此设置。
+Name unavailable	名称不可用
+Missing required field	缺少必填字段
+Audio player	音频播放器
+Video player	视频播放器
+HTML viewer	HTML 查看器
+Image viewer	图片查看器
+Notebook viewer	Notebook 查看器
+PDF viewer	PDF 查看器
+Text viewer	文本查看器
+Repo	仓库
+Code	代码
+Subtitle	副标题
+Add target	添加目标
+Self-watch target presets	自监控目标预设
+Initialized with	初始化方式
+Browser tools run on the SSH host this window is connected to, and Chrome there isn't accepting remote debugging. Complete these steps on the SSH host, not on this computer:	浏览器工具运行在此窗口连接的 SSH 主机上，但该主机的 Chrome 未开启远程调试。请在 SSH 主机（而非本机）上完成以下步骤：
+Web (desktop, remote agents)	网页版（桌面端，远程智能体）
+Web (desktop, remote agents, PWA)	网页版（桌面端，远程智能体，PWA）
+Web (mobile, remote agents)	网页版（移动端，远程智能体）
+Web (mobile, remote agents, PWA)	网页版（移动端，远程智能体，PWA）
+Choose Another File…	选择其他文件…
+Choose another SSH config file	选择其他 SSH 配置文件
+Could not restart the SSH server	无法重启 SSH 服务器
+Don't Allow	不允许
+Allow	允许
+Later	稍后
+Restart	重启
+Microphone access	麦克风访问权限
+Restart SSH server	重启 SSH 服务器
+Shared home directory	共享主目录
+Take Over	接管
+Stop Server	停止服务器
+Reconnect	重新连接
+Restarting…	正在重启…
+Reconnecting…	正在重新连接…
+Disconnected	已断开连接
+This window opens it again once it has started.	服务器启动后，此窗口将自动重新打开。
+Touch your security key	请轻触您的安全密钥
+Accept updated host keys?	接受更新后的主机密钥？
+SSH can't use your SSH config file. Fix the problem ssh reports, or choose another config file.	SSH 无法使用您的 SSH 配置文件。请修复 SSH 报告的问题，或选择其他配置文件。
+The SSH host isn't supported. Antigravity needs a Linux host on x64 or arm64 with glibc 2.26 or newer. Windows and macOS hosts aren't supported yet.	不支持此 SSH 主机。Antigravity 需要 x64 或 arm64 架构且 glibc 2.26 及以上的 Linux 主机，暂不支持 Windows 和 macOS 主机。
+Windows SSH hosts aren't supported yet. Antigravity needs a Linux host on x64 or arm64 with glibc 2.26 or newer.	暂不支持 Windows SSH 主机。Antigravity 需要 x64 或 arm64 架构且 glibc 2.26 及以上的 Linux 主机。
+Another host that shares your home directory runs the Antigravity server. Connect to that host, or connect again and choose Take Over.	另一台共享您主目录的主机正在运行 Antigravity 服务器。请连接到该主机，或重新连接并选择“接管”。
+Agents running on this host will stop and its window will close. The server starts again the next time you connect.	此主机上正在运行的智能体将停止，窗口也会关闭。下次连接时服务器会自动重新启动。
+All channels	所有频道
+All workers	所有工作智能体
+Clear filters	清除筛选
+Compare then and now	对比前后变化
+Coordinator	协调器
+Coordinator · Working	协调器 · 工作中
+Copy failed	复制失败
+Each takes a task, and they run in parallel.	每个成员认领一项任务并并行执行。
+Export GIF	导出 GIF
+Exporting…	正在导出…
+Filter by worker	按工作智能体筛选
+Fit the whole swarm	适应整个集群
+Frames	帧
+Many workers	多个工作智能体
+Message just sent	消息刚发送
+No loaded posts match	已加载的动态中没有匹配项
+No one is on this thread yet.	此讨论串暂无成员。
+No posts match	没有匹配的动态
+No posts yet	暂无动态
+No tasks completed yet.	暂无已完成任务。
+Not on the roster	不在成员名单中
+One board	一块消息板
+One goal	一个目标
+Posts to the swarm board will appear here as members talk.	成员交流时，集群消息板上的动态会显示在这里。
+Retired	已退役
+Retry loading earlier posts	重试加载更早动态
+Scrub through progress	拖动查看进度
+Search members	搜索成员
+Searching earlier posts…	正在搜索更早动态…
+Swarm stalled — no agents working	集群已停滞 — 当前没有智能体在工作
+Tasks done	已完成任务
+The coordinator splits it into tasks.	协调器将目标拆分为多个任务。
+Try a different search or member filter.	请尝试其他搜索词或成员筛选条件。
+Updates land here. You step in only when asked.	进度更新会汇集于此，您只需在被询问时介入。
+Waiting for the first update	等待首条更新
+Waiting on	等待对象
+Where each worker is, by thread	按讨论串查看各工作智能体进度
+Your swarm is starting	集群正在启动

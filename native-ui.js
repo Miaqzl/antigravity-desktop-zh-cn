@@ -2,14 +2,29 @@
 (() => {
   const E = require('electron');
   const dictionary = __FULL_DICTIONARY__;
+  const rules = [
+    [/^(\d+|No) agents? running$/, (_, n) => n === 'No' ? '没有运行中的智能体' : `${n} 个智能体运行中`],
+    [/^Open Antigravity$/, '打开 Antigravity'],
+    [/^Connect to WSL: (.+)$/, '连接 WSL：$1'],
+    [/^Allow (.+) to use your microphone\?$/, '允许 $1 使用您的麦克风？'],
+    [/^Finish this sign-in on (.+)\?$/, '要在 $1 上完成此次登录吗？'],
+    [/^Sign in to your organization for (.+)\?$/, '要为 $1 登录您的组织账号吗？'],
+    [/^Stop the Antigravity server on (.+)\?$/, '停止 $1 上的 Antigravity 服务器？'],
+    [/^(.+) is running server (.+); this app is (.+)\. Restart the server now\?$/, '$1 正在运行服务器 $2，当前应用版本为 $3。立即重启服务器？'],
+    [/^(.+) still runs Antigravity server (.+)\.$/, '$1 仍在运行 Antigravity 服务器 $2。'],
+    [/^Any (agent or task|agent, task or terminal) still running on it stops\. The server starts again with this app's version\.$/, (_, what) => `其上仍在运行的${what.includes('terminal') ? '智能体、任务或终端' : '智能体或任务'}都将停止，随后服务器将以当前应用版本重新启动。`],
+    [/^This window's Antigravity server runs on (.+), another machine that shares your home directory\.$/, '此窗口的 Antigravity 服务器运行在共享您主目录的另一台主机 $1 上。'],
+    [/^Your Antigravity server runs on (.+), another machine that shares your home directory\.$/, '您的 Antigravity 服务器运行在共享您主目录的另一台主机 $1 上。'],
+    [/^(.+), another machine that shares your home directory, started your Antigravity server\.$/, '共享您主目录的另一台主机 $1 已启动您的 Antigravity 服务器。'],
+    [/^(.+) can't be the SSH config file$/, '$1 不能作为 SSH 配置文件'],
+  ];
   const translate = value => {
     if (typeof value !== 'string') return value;
     const key=value.trim();
-    if (dictionary[key]) return value.replace(key,dictionary[key]);
-    const count=/^(\d+|No) agents? running$/.exec(key);
-    if(count)return count[1]==='No'?'没有运行中的智能体':`${count[1]} 个智能体运行中`;
-    if(/^Open Antigravity$/.test(key))return '打开 Antigravity';
-    if(/^Connect to WSL: /.test(key))return key.replace('Connect to WSL: ','连接 WSL：');
+    if (dictionary[key]) return value.replace(key, () => dictionary[key]);
+    for (const [pattern, replacement] of rules) {
+      if (pattern.test(key)) return value.replace(key, () => key.replace(pattern, replacement));
+    }
     return value;
   };
   function options(value) {

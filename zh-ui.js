@@ -1,4 +1,4 @@
-// Antigravity Desktop 2.32.1: local, offline UI translation.
+// Antigravity Desktop 2.35.2: local, offline UI translation.
 // Runs only in the application preload, not guest browser preloads.
 (() => {
   const dictionary = Object.assign(Object.create(null), __FULL_DICTIONARY__, {
@@ -73,7 +73,32 @@
     [/^Add shortcut for (.+)$/, (_,action)=>`为${translate(action)}添加快捷键`],
     [/^Edit shortcut for (.+)$/, (_,action)=>`编辑${translate(action)}的快捷键`],
     [/^Current (?:subscription )?plan:\s*(.+)$/i,(_,plan)=>`当前订阅套餐：${dictionary[plan]||plan}`],
-    [/^This (project|workspace) is managed by the (.+) automation and can only be deleted by deleting that automation\.$/,(_,kind,name)=>`此${kind==='project'?'项目':'工作区'}由 ${name} 自动化任务管理，只能通过删除该自动化任务来删除。`]
+    [/^This (project|workspace) is managed by the (.+) automation and can only be deleted by deleting that automation\.$/,(_,kind,name)=>`此${kind==='project'?'项目':'工作区'}由 ${name} 自动化任务管理，只能通过删除该自动化任务来删除。`],
+    [/^Yes, allow downloads from (.+)$/, '是，允许从 $1 下载'],
+    [/^Yes, always allow downloads from (.+)$/, '是，始终允许从 $1 下载'],
+    [/^Yes, save rule for '([\s\S]+)'$/, "是，为 '$1' 保存规则"],
+    [/^Yes, always allow (.+)$/, '是，始终允许 $1'],
+    [/^Couldn't delete cookies for (.+)$/, '无法删除 $1 的 Cookie'],
+    [/^Restarting the Antigravity server on (.+)…$/, '正在重启 $1 上的 Antigravity 服务器…'],
+    [/^Reconnecting to (.+)…$/, '正在重新连接到 $1…'],
+    [/^Disconnected from (.+)$/, '已断开与 $1 的连接'],
+    [/^Agents keep running on (.+) unless its server stopped\.$/, '除非服务器停止，否则智能体仍会在 $1 上继续运行。'],
+    [/^Agents keep running on (.+)\.$/, '智能体仍会在 $1 上继续运行。'],
+    [/^Its server on (.+) stopped, and its agents with it\.$/, '$1 上的服务器已停止，其智能体也随之停止。'],
+    [/^Its agents on (.+) stopped with it\.$/, '$1 上的智能体也随之停止。'],
+    [/^Trust (.+)\?$/, '信任 $1？'],
+    [/^Connect to (.+) anyway\?$/, '仍要连接到 $1？'],
+    [/^Add (.+) to ssh-agent\?$/, '将 $1 添加到 ssh-agent？'],
+    [/^Question from (.+)$/, '来自 $1 的询问'],
+    [/^Verification code for (.+)$/, '$1 的验证码'],
+    [/^Current password for (.+)$/, '$1 的当前密码'],
+    [/^New password for (.+)$/, '$1 的新密码'],
+    [/^Confirm new password for (.+)$/, '确认 $1 的新密码'],
+    [/^Password for (.+)$/, '$1 的密码'],
+    [/^Passphrase for (.+)$/, '$1 的密钥口令'],
+    [/^PIN for (.+)$/, '$1 的 PIN 码'],
+    [/^Sign in to (.+)$/, '登录到 $1'],
+    [/^Setting up WSL: (.+)$/, '正在配置 WSL：$1']
   );
   const lower = new Map(Object.entries(dictionary).map(([k,v])=>[k.trim().replace(/\s+/g,' ').toLowerCase(),v]));
   const savedText = new WeakMap();
