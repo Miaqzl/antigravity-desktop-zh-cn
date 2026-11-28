@@ -1,4 +1,4 @@
-// Antigravity Desktop 2.35.2: local, offline UI translation.
+// Antigravity Desktop 2.36.0: local, offline UI translation.
 // Runs only in the application preload, not guest browser preloads.
 (() => {
   const dictionary = Object.assign(Object.create(null), __FULL_DICTIONARY__, {
@@ -98,7 +98,10 @@
     [/^Passphrase for (.+)$/, '$1 的密钥口令'],
     [/^PIN for (.+)$/, '$1 的 PIN 码'],
     [/^Sign in to (.+)$/, '登录到 $1'],
-    [/^Setting up WSL: (.+)$/, '正在配置 WSL：$1']
+    [/^Setting up WSL: (.+)$/, '正在配置 WSL：$1'],
+    [/^Hide non-admin \((\d+)\)$/, '隐藏非管理员 ($1)'],
+    [/^Show all \((\d+)\)$/, '显示全部 ($1)'],
+    [/^Reset \((\d+)\)$/, '重置 ($1)']
   );
   const lower = new Map(Object.entries(dictionary).map(([k,v])=>[k.trim().replace(/\s+/g,' ').toLowerCase(),v]));
   const savedText = new WeakMap();
