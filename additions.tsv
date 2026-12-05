@@ -1404,3 +1404,277 @@ Design Doc	设计文档
 Google Doc	Google 文档
 Google Sheet	Google 表格
 Side Question Conversation Log	旁白提问对话记录
+API Keys	API 密钥
+Gemini API Key	Gemini API 密钥
+Gemini API key	Gemini API 密钥
+Manage API Key	管理 API 密钥
+Enter API key	输入 API 密钥
+Show API key	显示 API 密钥
+Hide API key	隐藏 API 密钥
+Delete key	删除密钥
+Saved Gemini API key	已保存的 Gemini API 密钥
+Using your Gemini API key	正在使用你的 Gemini API 密钥
+Add your Google AI Studio key to use Gemini models at API pricing for chats on this computer.	添加你的 Google AI Studio 密钥，即可在此电脑上按 API 定价使用 Gemini 模型进行对话。
+Gemini API key status is unavailable.	Gemini API 密钥状态不可用。
+API key saved.	API 密钥已保存。
+API key deleted.	API 密钥已删除。
+API key reset.	API 密钥已重置。
+Failed to save API key. Please try again.	保存 API 密钥失败，请重试。
+Failed to delete API key. Please try again.	删除 API 密钥失败，请重试。
+Failed to reset API key. Please try again.	重置 API 密钥失败，请重试。
+AI Credits are used when you've exceeded your model quota.	超出模型配额后将消耗 AI 积分。
+Banked Resets	储备重置
+Covered by Banked Resets	包含在储备重置范围内
+You have a banked reset	你拥有 1 次储备重置
+Use 1 banked reset?	使用 1 次储备重置？
+Use reset	使用重置
+Reset Gemini usage	重置 Gemini 用量
+Resetting Gemini usage	正在重置 Gemini 用量
+Gemini limits	Gemini 配额限制
+Gemini quota reset	Gemini 配额重置
+Gemini quota restored to 100%!	Gemini 配额已恢复至 100%！
+Gemini quota restored to 100%! Your banked reset was applied.	Gemini 配额已恢复至 100%！已应用你的储备重置。
+Refill your Gemini limits to 100%. The soonest-expiring reset is used first.	将你的 Gemini 配额重置为 100%。系统将优先消耗最早到期的储备重置。
+Banked resets cannot be used right now.	当前无法使用储备重置。
+Could not reset quota right now. Please try again in a moment.	当前无法重置配额，请稍后再试。
+Only your Google One family plan manager can redeem banked resets.	仅 Google One 家庭方案管理员可以兑换储备重置。
+You still have at least 20% quota remaining. Unused quota won't carry over.	你当前仍有至少 20% 的剩余配额。未用完的配额不会结转。
+Your Gemini usage does not need a reset right now (all covered limits are already at 100%).	你的 Gemini 用量当前无需重置（所有涵盖的配额均为 100%）。
+Your banked reset was applied. You can continue your conversation immediately.	已应用你的储备重置，你可以立即继续对话。
+Good voice call	语音通话体验良好
+Bad voice call	语音通话体验不佳
+Rate call	评价通话
+Additional voice call feedback	补充语音通话反馈
+What did you like about this call? (optional)	这次通话有哪些让你满意的地方？（可选）
+What did you like? Select any that apply (optional).	你满意哪些方面？可多选（可选）。
+What was off? Select any that apply (optional).	哪里不太对劲？可多选（可选）。
+Accurate	准确
+Clear answers	回答清晰
+Fast replies	回复迅速
+Got it done	完成了任务
+Natural voice	语音自然
+Understood me	听懂了我的意思
+Call dropped	通话中断
+Cut me off	打断了我
+Didn't do it	没有做到
+Made things up	编造内容
+Misheard me	听错了我的话
+Too slow	太慢了
+Too wordy	太啰嗦了
+Thanks for the feedback	感谢你的反馈
+Feedback is not available here	此处不可提交反馈
+Send feedback or report a problem.	发送反馈或报告问题。
+Send feedback with your account	使用你的账号发送反馈
+Use /feedback on its own to open the feedback form	单独输入 /feedback 以打开反馈表单
+Voice dictation error	语音听写错误
+Dismiss voice dictation error	关闭语音听写错误提示
+Voice dictation failed. Please try again.	语音听写失败，请重试。
+Voice dictation is temporarily busy or another session is active. Close other dictation sessions or try again in a moment.	语音听写暂时繁忙或有其他会话正在进行。请关闭其他听写会话或稍后再试。
+Voice dictation is unavailable right now. Check your permissions or try again later.	语音听写当前不可用。请检查权限或稍后再试。
+Voice dictation lost connection. Check your network and try again.	语音听写连接中断。请检查网络后重试。
+Voice dictation timed out. Please try again.	语音听写超时，请重试。
+Could not access your microphone. Make sure no other app is using it and try again.	无法访问麦克风。请确保没有其他应用正在占用，然后重试。
+No microphone was found. Connect or enable an audio input device and try again.	未检测到麦克风。请连接或启用音频输入设备后重试。
+Permission was denied. Allow microphone access in your browser or system settings and try again.	权限被拒绝。请在浏览器或系统设置中允许访问麦克风后重试。
+Your sign-in session expired. Sign in again to use voice dictation.	你的登录会话已过期。请重新登录以使用语音听写。
+Computer app access	电脑应用访问权限
+Computer use: app permissions	电脑操作：应用权限
+Device Control and Data Access	设备控制与数据访问
+Apps set to Always can be used in the background without asking; the agent still asks before deleting or sending. Terminals, code editors, password managers and system settings are always blocked.	设为“始终允许”的应用可在后台无需询问直接使用；但执行删除或发送操作前，智能体仍会询问你。终端、代码编辑器、密码管理器和系统设置始终处于阻止状态。
+Always isn't available for this app.	此应用不支持设为“始终允许”。
+Always isn't available for this app. Allow it for this task or conversation instead.	此应用不支持设为“始终允许”。请改为仅针对当前任务或对话允许。
+App permissions are unavailable right now.	当前无法获取应用权限。
+App permissions were reset: every app asks again.	应用权限已重置：所有应用将重新询问授权。
+No apps are set to Always or Never. Choose one when the agent asks to control an app.	尚未有应用设为“始终允许”或“从不允许”。当智能体请求控制应用时可进行选择。
+Revoke all Always	撤销全部“始终允许”
+This app is blocked for computer use.	此应用已被禁止用于电脑操作。
+Too many apps are set. Remove one first.	已设置的应用数量过多，请先移除一个。
+App identity check is taking longer than expected	应用身份验证耗时超出预期
+Could not verify app identity	无法验证应用身份
+Waiting for app identity verification	正在等待应用身份验证
+Waiting for computer app access approval	正在等待批准电脑应用访问权限
+Waiting for you to approve computer app access	正在等待你批准电脑应用访问权限
+Sensitive action	敏感操作
+Sensitive action confirmation	敏感操作确认
+Confirm sensitive action	确认敏感操作
+A sensitive action is waiting.	有一项敏感操作正在等待确认。
+Confirm before the agent continues	请先确认，再让智能体继续
+Open to review and confirm	打开以查看并确认
+Open to review and confirm before the agent continues.	打开以在智能体继续前查看并确认。
+Waiting for you to confirm a sensitive action	正在等待你确认敏感操作
+Waiting to confirm a sensitive action	等待确认敏感操作
+This action can't be approved here. Take over or deny.	此操作无法在此批准。请亲自接管或拒绝。
+Take over myself	由我亲自接管
+Take control	接管控制
+Deny & Stop	拒绝并停止
+Choice already saved	选择已保存
+Choose again.	请重新选择。
+Click again in the app.	请在应用中再次点击。
+Click in this window, then choose again.	请先点击此窗口，然后再重新选择。
+Click the button in this window to choose.	请点击此窗口中的按钮进行选择。
+Saving your choice	正在保存你的选择
+Couldn't save this choice. Choose an option below instead.	无法保存此选择。请改为选择下方选项。
+Take a moment to read the request, then choose again.	请稍候阅读请求内容，然后重新选择。
+Take a moment to review, then try again.	请稍候查看，然后重试。
+This request is no longer available.	此请求已失效。
+Site	网站
+Site Access	网站访问权限
+Approved Sites	已批准的网站
+Add site	添加网站
+Configure the websites the agent can visit or read.	配置智能体可以访问或读取的网站。
+One list for all websites the agent can visit or read. Accessible from both General → Permissions and Browser.	统一管理智能体可访问或读取的所有网站。可在“常规 → 权限”和“浏览器”中查看。
+Websites allowed, asked, or blocked for the agent. Clicking "Always allow" on a prompt adds the site here.	设置允许、询问或阻止智能体访问的网站。在提示中点击“始终允许”会将该网站添加到此处。
+Browser File Downloads	浏览器文件下载
+Allow or block sites from saving files to your computer through the built-in browser.	允许或阻止网站通过内置浏览器将文件保存到你的电脑。
+Requesting your permission to download from:	正在请求你的许可，以从以下位置下载：
+Requesting your permission to open site:	正在请求你的许可，以打开网站：
+Sites in Chrome	Chrome 中的网站
+Select Chrome profile	选择 Chrome 配置文件
+Search Chrome sites	搜索 Chrome 网站
+Import from Chrome	从 Chrome 导入
+Import selected	导入所选
+Signed in in Chrome	已在 Chrome 中登录
+Checking Chrome profiles...	正在检查 Chrome 配置文件…
+Could not check Chrome profiles.	无法检查 Chrome 配置文件。
+Couldn't load Chrome profiles.	无法加载 Chrome 配置文件。
+Couldn't load Chrome sites.	无法加载 Chrome 网站。
+Choose sites to sign into using your Chrome sessions. Nothing is selected until you choose it.	选择要使用 Chrome 登录状态的网站。在你勾选前不会选中任何项。
+No cookies found for the selected sites in Chrome.	在 Chrome 中未找到所选网站的 Cookie。
+No local Chrome profile available. Managed and work profiles are excluded.	没有可用的本地 Chrome 配置文件（已排除受管和工作配置文件）。
+No sites have cookies in this Chrome profile.	此 Chrome 配置文件中没有任何网站的 Cookie。
+Back to Browser	返回浏览器
+Back to Cookies by Site	返回按网站查看 Cookie
+Back to General	返回常规
+Copy Chrome remote debugging link	复制 Chrome 远程调试链接
+Copied Chrome remote debugging link	已复制 Chrome 远程调试链接
+Live browser	实时浏览器
+Browser agents	浏览器智能体
+Browser control queue is full	浏览器控制队列已满
+Browser tab is locked while an agent step is active	智能体步骤执行期间浏览器标签页已锁定
+Browser tools are disabled in the Gemini app.	Gemini 应用中已禁用浏览器工具。
+Browser tools are not available in the Gemini app.	Gemini 应用中不可用浏览器工具。
+Browser tools are not available in this session.	当前会话中不可用浏览器工具。
+Control went back to the agent: no input for two minutes.	控制权已交回智能体：两分钟内无操作。
+Control went back to the agent: the time limit was reached.	控制权已交回智能体：已达到时间限制。
+Controlled elsewhere	正在他处受控
+Someone else is controlling this tab.	其他位置正在控制此标签页。
+The browser has not started yet	浏览器尚未启动
+The browser session restarted; earlier tabs were closed.	浏览器会话已重启，之前的标签页已关闭。
+The browser view is not available for this conversation	此对话不支持浏览器视图
+The browser was restarted. Pages that were open, text typed into them and sign-ins from before are gone.	浏览器已重启。此前打开的页面、输入的文本及登录状态均已清除。
+The page shows here once the agent opens one.	智能体打开页面后将显示在此处。
+The tab was closed.	标签页已关闭。
+Navigation stack	导航栈
+Untrusted folders	不受信任的文件夹
+Workspace Trust is not available	工作区信任不可用
+Workspace Trust is off	工作区信任已关闭
+Trusted (inherited)	已信任（继承）
+Not trusted	不受信任
+Stay restricted	保持受限模式
+This project is in Restricted Mode	此项目处于受限模式
+This project is in Restricted Mode because it contains an untrusted folder. Customizations from this project (MCP servers, hooks, agents, plugins, environment variables) are blocked until all of its folders are trusted.	由于包含不受信任的文件夹，此项目当前处于受限模式。在信任其所有文件夹之前，项目自定义配置（MCP 服务器、钩子、智能体、插件、环境变量）将被阻止。
+Trusting a folder also allows customizations in its parent folders, up to the root of its repository.	信任某个文件夹也会同时允许其父文件夹（直至仓库根目录）中的自定义配置。
+Couldn't trust these folders. Try again.	无法信任这些文件夹，请重试。
+Couldn't trust this folder.	无法信任此文件夹。
+Couldn't trust this project. Try again.	无法信任此项目，请重试。
+Couldn't untrust this folder.	无法取消信任此文件夹。
+Personal Agents	个人智能体
+Personal Agents Options	个人智能体选项
+Team Agents	团队智能体
+Team Agents Options	团队智能体选项
+Remote Agents	远程智能体
+Remote Conversations	远程对话
+Remote Project	远程项目
+Available Locally	本地可用
+Available in Remote	远程可用
+Upload to Remote	上传至远程
+Replace Skill	替换技能
+Same conversation each run	每次运行使用同一对话
+New conversation each run	每次运行开启新对话
+Change conversation	切换对话
+Instructions and tools	指令与工具
+Added customizations are available in new conversations	添加的自定义配置将在新对话中生效
+Available in new conversations	在新对话中可用
+Available in a moment	稍后可用
+Never used	从未使用
+Runs in	运行于
+Filter projects	筛选项目
+Filter workspaces	筛选工作区
+Open Projects	打开项目
+Quick switch	快速切换
+Most relevant first	按相关性优先
+Branch switching is not supported for Remote Control projects	远程控制项目不支持切换分支
+Compressed skill archive exceeds the 2 MiB upload limit.	压缩后的技能包超过 2 MiB 上传限制。
+Failed to check existing skills.	检查现有技能失败。
+Failed to delete remote skill.	删除远程技能失败。
+Failed to open folder picker.	无法打开文件夹选择器。
+Failed to read skill folder.	读取技能文件夹失败。
+Failed to upload skill.	上传技能失败。
+Failed to upload skills.	上传技能失败。
+Local skill upload is not available.	本地技能上传不可用。
+Remote skill deletion is not available.	远程技能删除不可用。
+Skill folder name cannot be empty.	技能文件夹名称不能为空。
+Skill upload is not available.	技能上传不可用。
+Selected folder is empty.	所选文件夹为空。
+Re-upload the folder if you want it back.	如需恢复，请重新上传该文件夹。
+This removes it from your config directory.	这将从你的配置目录中移除它。
+This removes it from your remote personal skills.	这将从你的远程个人技能中移除它。
+Could not load plugin panels	无法加载插件面板
+Could not load plugin panels.	无法加载插件面板。
+Could not load the plugin panel.	无法加载该插件面板。
+Could not start the plugin panel.	无法启动该插件面板。
+Failed to start plugin panel.	启动插件面板失败。
+Plugin panel is stopped.	插件面板已停止。
+Plugin panel is unavailable.	插件面板不可用。
+The MCP App view crashed	MCP 应用视图已崩溃
+The MCP App view did not load in time	MCP 应用视图加载超时
+The MCP App view failed to load	MCP 应用视图加载失败
+Hide name and email	隐藏姓名和邮箱
+Hide your name, email, and profile photo from the greeting, settings, and feedback screens.	在欢迎界面、设置和反馈页面中隐藏你的姓名、邮箱和头像。
+Seasonal touches	节日装饰
+Hide Seasonal Touches	隐藏节日装饰
+Hide snow	隐藏雪花特效
+Small holiday details through Jan 1	持续至 1 月 1 日的节日小细节
+Connecting…	正在连接…
+Continue to Sign In	继续登录
+Open sign-in page	打开登录页面
+Sign in directly on Google.	直接在 Google 上登录。
+Failed to start sign-in	无法启动登录
+Your sign-in page was opened in a new browser tab. If your browser blocked the popup, open it directly below.	登录页面已在新浏览器标签页中打开。如果浏览器拦截了弹窗，请直接点击下方打开。
+Connect an account so the agent can run automations while you're offline.	关联账号，以便智能体在你离线时也能运行自动化任务。
+Sign in to an app once and your agent can use it on any device. Newly connected apps are available in new conversations. Open an app to see the account it uses or to disconnect it.	只需登录一次应用，智能体即可在任意设备上使用。新关联的应用将在新对话中生效。打开应用可查看所关联账号或断开连接。
+Delivered to agent	已发送给智能体
+Queued for delivery to the agent	已排队等待发送给智能体
+Send after the current tool call.	在当前工具调用完成后发送。
+Message delivery failed	消息发送失败
+Compacted since the last response; counts update after the next one.	自上次回复后已压缩上下文；统计数据将在下次回复后更新。
+The conversation is read-only	此对话为只读状态
+The conversation takes no message	此对话不接收消息
+This conversation isn't available here right now.	此对话当前在此处不可用。
+You can open its conversations when it reconnects.	重新连接后即可打开其对话。
+Its conversations appear when it reconnects.	重新连接后将显示其对话。
+The environment is not running	环境未在运行
+The models of this machine are still loading.	本机的模型仍在加载中。
+Update required	需要更新
+Free	免费
+<1K users	不足 1,000 位用户
+Fewer than 1,000 users	不足 1,000 位用户
+Element	元素
+Copy OAuth redirect URI	复制 OAuth 重定向 URI
+If your server requires an OAuth redirect URI, register:	如果你的服务器需要 OAuth 重定向 URI，请注册：
+Placeholder env var	占位环境变量
+Placeholder env var is required.	必须填写占位环境变量。
+Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.	绝不会在你的环境中暴露，仅在向允许的主机发起请求时由代理注入。
+Never exposed inside your environment. The proxy injects this secret only on requests to allowed hosts.	绝不会在你的环境中暴露，代理仅在向允许的主机发起请求时注入此密钥。
+Your environment gets a fake placeholder value under this name. The proxy swaps in the real secret only on requests to allowed hosts.	你的环境将在此名称下获得一个假占位值，代理仅在向允许的主机发起请求时替换为真实密钥。
+At least one host is required (comma-separated). Leaving this empty does not allow all hosts.	至少需要填写一个主机（以逗号分隔）。留空不会允许所有主机。
+Plugin configuration is missing a server URL variable.	插件配置缺少服务器 URL 变量。
+Server URL must be an HTTPS URL	服务器 URL 必须为 HTTPS 地址
+Falcon MCP server URL	Falcon MCP 服务器 URL
+Your CrowdStrike Falcon MCP server URL	你的 CrowdStrike Falcon MCP 服务器 URL
+Couldn't save this change. Try again.	无法保存此更改，请重试。
+Failed to save configuration	保存配置失败
+Text to send	要发送的文本
+Text to type	要输入的文本
+No command.	无命令。
+Agent's description (not verified)	智能体提供的描述（未经验证）

@@ -24,7 +24,7 @@ def extract(data, header, start, name):
     offset = start + int(meta['offset'])
     return data[offset:offset+meta['size']]
 
-SUPPORTED_VERSION = '2.36.0'
+SUPPORTED_VERSION = '2.38.0'
 
 def build(data, payload, dictionary=None):
     header, start = read_asar(data)
